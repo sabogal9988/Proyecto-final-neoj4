@@ -1,0 +1,54 @@
+# ==================================
+# ENTORNO VIRTUAL
+# ==================================
+.venv/
+venv/
+env/
+*.env
+
+# ==================================
+# ARCHIVOS TEMPORALES PYTHON
+# ==================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# ==================================
+# ARCHIVOS DE LOG / CACHE
+# ==================================
+*.log
+*.tmp
+*.cache
+
+# ==================================
+# ARCHIVOS DE BD / NEO4J / MODELOS
+# ==================================
+*.db
+*.bin
+*.npy
+*.npz
+
+# Si guardas embeddings locales
+embeddings/
+chroma/
+
+# ==================================
+# CARPETAS LOCALES QUE NO QUIERES SUBIR
+# (si quieres subirlas, me dices y las quito)
+# ==================================
+documentos/
+imagenes/
+
+# ==================================
+# VISUAL STUDIO CODE
+# ==================================
+.vscode/
+.history/
+
+# ==================================
+# ARCHIVOS DEL SISTEMA
+# ==================================
+.DS_Store
+Thumbs.db
